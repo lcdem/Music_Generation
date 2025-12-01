@@ -1,0 +1,627 @@
+
+Token 0 
+CPBP Marginals: tensor([[9.5035e-01, 4.7714e-06, 4.9649e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[9.4729e-01, 4.7561e-06, 5.2704e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 0
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 1 ===
+cmt_probs: tensor([[9.7379e-01, 8.4016e-06, 2.6199e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 1 
+CPBP Marginals: tensor([[9.7235e-01, 8.3891e-06, 2.7643e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[9.7379e-01, 8.4016e-06, 2.6199e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 0
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 2 ===
+cmt_probs: tensor([[9.7567e-01, 5.8334e-06, 2.4326e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 2 
+CPBP Marginals: tensor([[9.7078e-01, 5.8042e-06, 2.9213e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[9.7567e-01, 5.8334e-06, 2.4326e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 0
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 3 ===
+cmt_probs: tensor([[9.7476e-01, 4.9624e-06, 2.5238e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 3 
+CPBP Marginals: tensor([[9.6486e-01, 4.9120e-06, 3.5135e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[9.7476e-01, 4.9624e-06, 2.5238e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 0
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 4 ===
+cmt_probs: tensor([[9.6601e-01, 6.3054e-06, 3.3988e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 4 
+CPBP Marginals: tensor([[9.4397e-01, 6.1615e-06, 5.6026e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[9.6601e-01, 6.3054e-06, 3.3988e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 5 ===
+cmt_probs: tensor([[5.2171e-05, 9.6246e-01, 3.7490e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 5 
+CPBP Marginals: tensor([[5.1728e-05, 9.5428e-01, 4.5663e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[5.2171e-05, 9.6246e-01, 3.7490e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 6 ===
+cmt_probs: tensor([[0.0008, 0.6016, 0.3976]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 6 
+CPBP Marginals: tensor([[0.0006, 0.5032, 0.4961]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0008, 0.6016, 0.3976]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 7 ===
+cmt_probs: tensor([[9.8487e-05, 9.8149e-01, 1.8408e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 7 
+CPBP Marginals: tensor([[9.8466e-05, 9.8129e-01, 1.8613e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[9.8487e-05, 9.8149e-01, 1.8408e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 8 ===
+cmt_probs: tensor([[4.8218e-05, 8.9247e-03, 9.9103e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 8 
+CPBP Marginals: tensor([[5.5635e-05, 1.0298e-02, 9.8965e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[4.8218e-05, 8.9247e-03, 9.9103e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 9 ===
+cmt_probs: tensor([[1.2684e-04, 5.0540e-01, 4.9447e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 9 
+CPBP Marginals: tensor([[1.6447e-04, 6.5535e-01, 3.4448e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[1.2684e-04, 5.0540e-01, 4.9447e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 10 ===
+cmt_probs: tensor([[0.0041, 0.2047, 0.7911]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 10 
+CPBP Marginals: tensor([[0.0090, 0.4476, 0.5433]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0041, 0.2047, 0.7911]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 11 ===
+cmt_probs: tensor([[2.5597e-04, 1.5151e-01, 8.4824e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 11 
+CPBP Marginals: tensor([[5.4521e-04, 3.2271e-01, 6.7674e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[2.5597e-04, 1.5151e-01, 8.4824e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 12 ===
+cmt_probs: tensor([[0.0013, 0.1744, 0.8243]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 12 
+CPBP Marginals: tensor([[0.0039, 0.5126, 0.4835]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0013, 0.1744, 0.8243]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 13 ===
+cmt_probs: tensor([[0.0008, 0.4868, 0.5124]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 13 
+CPBP Marginals: tensor([[0.0013, 0.8000, 0.1987]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0008, 0.4868, 0.5124]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 14 ===
+cmt_probs: tensor([[2.5247e-04, 7.9030e-01, 2.0944e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 14 
+CPBP Marginals: tensor([[2.9700e-04, 9.2972e-01, 6.9984e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[2.5247e-04, 7.9030e-01, 2.0944e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 15 ===
+cmt_probs: tensor([[0.0163, 0.1551, 0.8285]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 15 
+CPBP Marginals: tensor([[0.0354, 0.3367, 0.6279]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0163, 0.1551, 0.8285]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 16 ===
+cmt_probs: tensor([[0.0010, 0.4406, 0.5584]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 16 
+CPBP Marginals: tensor([[0.0011, 0.4844, 0.5145]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0010, 0.4406, 0.5584]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 17 ===
+cmt_probs: tensor([[0.0023, 0.2581, 0.7396]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 17 
+CPBP Marginals: tensor([[0.0026, 0.2876, 0.7099]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0023, 0.2581, 0.7396]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 18 ===
+cmt_probs: tensor([[3.7559e-04, 8.8440e-01, 1.1523e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 18 
+CPBP Marginals: tensor([[3.8423e-04, 9.0474e-01, 9.4872e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[3.7559e-04, 8.8440e-01, 1.1523e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 19 ===
+cmt_probs: tensor([[3.9782e-04, 3.2584e-01, 6.7376e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 19 
+CPBP Marginals: tensor([[4.5017e-04, 3.6872e-01, 6.3083e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[3.9782e-04, 3.2584e-01, 6.7376e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 20 ===
+cmt_probs: tensor([[2.3852e-04, 7.5662e-01, 2.4314e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 20 
+CPBP Marginals: tensor([[2.5262e-04, 8.0132e-01, 1.9843e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[2.3852e-04, 7.5662e-01, 2.4314e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 21 ===
+cmt_probs: tensor([[0.0011, 0.4668, 0.5320]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 21 
+CPBP Marginals: tensor([[0.0013, 0.5248, 0.4739]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0011, 0.4668, 0.5320]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 22 ===
+cmt_probs: tensor([[1.1462e-04, 9.0935e-01, 9.0533e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 22 
+CPBP Marginals: tensor([[1.1744e-04, 9.3169e-01, 6.8189e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[1.1462e-04, 9.0935e-01, 9.0533e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 23 ===
+cmt_probs: tensor([[5.5654e-04, 6.2934e-03, 9.9315e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 23 
+CPBP Marginals: tensor([[7.3469e-04, 8.3080e-03, 9.9096e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[5.5654e-04, 6.2934e-03, 9.9315e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 24 ===
+cmt_probs: tensor([[2.9836e-05, 7.9399e-01, 2.0599e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 24 
+CPBP Marginals: tensor([[3.1811e-05, 8.4653e-01, 1.5344e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[2.9836e-05, 7.9399e-01, 2.0599e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 25 ===
+cmt_probs: tensor([[0.0026, 0.1658, 0.8316]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 25 
+CPBP Marginals: tensor([[0.0034, 0.2165, 0.7801]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0026, 0.1658, 0.8316]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 26 ===
+cmt_probs: tensor([[6.4214e-05, 9.7097e-01, 2.8964e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 26 
+CPBP Marginals: tensor([[6.4703e-05, 9.7836e-01, 2.1578e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[6.4214e-05, 9.7097e-01, 2.8964e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 27 ===
+cmt_probs: tensor([[0.0115, 0.1362, 0.8523]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 27 
+CPBP Marginals: tensor([[0.0145, 0.1708, 0.8147]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0115, 0.1362, 0.8523]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 28 ===
+cmt_probs: tensor([[0.0008, 0.8025, 0.1967]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 28 
+CPBP Marginals: tensor([[0.0009, 0.8529, 0.1462]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0008, 0.8025, 0.1967]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 29 ===
+cmt_probs: tensor([[6.4987e-05, 1.5130e-02, 9.8480e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 29 
+CPBP Marginals: tensor([[1.0065e-04, 2.3434e-02, 9.7647e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[6.4987e-05, 1.5130e-02, 9.8480e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 30 ===
+cmt_probs: tensor([[7.5695e-05, 7.6288e-01, 2.3705e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 30 
+CPBP Marginals: tensor([[8.3973e-05, 8.4631e-01, 1.5361e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[7.5695e-05, 7.6288e-01, 2.3705e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 31 ===
+cmt_probs: tensor([[2.6783e-04, 3.2627e-03, 9.9647e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 31 
+CPBP Marginals: tensor([[4.4534e-04, 5.4251e-03, 9.9413e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[2.6783e-04, 3.2627e-03, 9.9647e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 32 ===
+cmt_probs: tensor([[4.2458e-05, 9.8522e-01, 1.4741e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 32 
+CPBP Marginals: tensor([[3.7413e-05, 8.6814e-01, 1.3182e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[4.2458e-05, 9.8522e-01, 1.4741e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 33 ===
+cmt_probs: tensor([[0.0850, 0.3542, 0.5608]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 33 
+CPBP Marginals: tensor([[0.0163, 0.0678, 0.9159]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0850, 0.3542, 0.5608]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 34 ===
+cmt_probs: tensor([[2.3470e-05, 9.9549e-01, 4.4826e-03]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 34 
+CPBP Marginals: tensor([[2.2536e-05, 9.5586e-01, 4.4119e-02]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[2.3470e-05, 9.9549e-01, 4.4826e-03]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 1
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 35 ===
+cmt_probs: tensor([[0.0374, 0.0682, 0.8944]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+
+Token 35 
+CPBP Marginals: tensor([[0.0048, 0.0088, 0.9864]], device='cuda:0', dtype=torch.float64)
+CMT CMT probs: tensor([[0.0374, 0.0682, 0.8944]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 36 ===
+cmt_probs: tensor([[3.7069e-04, 1.9043e-01, 8.0920e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+
+Token 36 
+CPBP Marginals: tensor([[4.3490e-05, 2.2342e-02, 9.7761e-01]], device='cuda:0',
+       dtype=torch.float64)
+CMT CMT probs: tensor([[3.7069e-04, 1.9043e-01, 8.0920e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+sampled_idx: 2
+
+rhythm_result after update: tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+
+=== SAMPLING_RHYTHM_TOKEN token 37 ===
+cmt_probs: tensor([[6.0431e-05, 2.1341e-02, 9.7860e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)

@@ -1,0 +1,1479 @@
+=> Python sys.path now contains:
+[C:/Users/lcdem/OneDrive/Documents/Polytechnique/Maitrise/Recherche/CMT_CPBP/CMT_CPBP_Clean, C:\Users\lcdem\miniconda3\envs\cmt_cpbp\python310.zip, C:\Users\lcdem\miniconda3\envs\cmt_cpbp\DLLs, C:\Users\lcdem\miniconda3\envs\cmt_cpbp\lib, C:\Program Files\Zulu\zulu-21\bin, C:\Users\lcdem\miniconda3\envs\cmt_cpbp, C:\Users\lcdem\miniconda3\envs\cmt_cpbp\lib\site-packages]
+rhythm_result
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:35.800328600
+cmt_probs
+tensor([[9.4729e-01, 4.7561e-06, 5.2704e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[9.4729e-01, 4.7561e-06, 5.2704e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 0
+0.9472914 4.756078E-6 0.05270389 
+rhythm_result
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:36.648759600
+cmt_probs
+tensor([[9.7379e-01, 8.4016e-06, 2.6199e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[9.7379e-01, 8.4016e-06, 2.6199e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 1
+0.97379285 8.40155E-6 0.02619884 
+Jep RETURNED LONG: 0
+rhythm_result
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:36.802496400
+cmt_probs
+tensor([[9.7567e-01, 5.8334e-06, 2.4326e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[9.7567e-01, 5.8334e-06, 2.4326e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 2
+0.9756678 5.833402E-6 0.024326403 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+rhythm_result
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:36.920072200
+cmt_probs
+tensor([[9.7476e-01, 4.9624e-06, 2.5238e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[9.7476e-01, 4.9624e-06, 2.5238e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 3
+0.97475725 4.9623677E-6 0.025237694 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+rhythm_result
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.040812100
+cmt_probs
+tensor([[9.6601e-01, 6.3054e-06, 3.3988e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[9.6601e-01, 6.3054e-06, 3.3988e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 4
+0.9660059 6.305357E-6 0.033987746 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.178906300
+cmt_probs
+tensor([[5.2171e-05, 9.6246e-01, 3.7490e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[5.2171e-05, 9.6246e-01, 3.7490e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 5
+5.217066E-5 0.9624578 0.03749002 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.310082100
+cmt_probs
+tensor([[0.0008, 0.6016, 0.3976]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0008, 0.6016, 0.3976]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 6
+7.765836E-4 0.6016141 0.3976093 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.461907100
+cmt_probs
+tensor([[9.8487e-05, 9.8149e-01, 1.8408e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[9.8487e-05, 9.8149e-01, 1.8408e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 7
+9.8486904E-5 0.9814937 0.018407742 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.567767600
+cmt_probs
+tensor([[4.8218e-05, 8.9247e-03, 9.9103e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[4.8218e-05, 8.9247e-03, 9.9103e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 8
+4.821752E-5 0.008924718 0.99102706 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.678776900
+cmt_probs
+tensor([[1.2684e-04, 5.0540e-01, 4.9447e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[1.2684e-04, 5.0540e-01, 4.9447e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 9
+1.2683532E-4 0.50540173 0.49447143 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.793459600
+cmt_probs
+tensor([[0.0041, 0.2047, 0.7911]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0041, 0.2047, 0.7911]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 10
+0.004135224 0.20474242 0.79112226 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:37.904453900
+cmt_probs
+tensor([[2.5597e-04, 1.5151e-01, 8.4824e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[2.5597e-04, 1.5151e-01, 8.4824e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 11
+2.5597058E-4 0.1515085 0.8482356 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.036785400
+cmt_probs
+tensor([[0.0013, 0.1744, 0.8243]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0013, 0.1744, 0.8243]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 12
+0.0013213628 0.17435569 0.82432294 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Domaine du jeton AVANT BP: 12
+{0  <0.4463350044226329>, 1  <0.4463350044226329>, 2  <0.10732999115473427>}
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.161312200
+cmt_probs
+tensor([[0.0008, 0.4868, 0.5124]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0008, 0.4868, 0.5124]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 13
+7.7544333E-4 0.48684052 0.51238406 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.276133400
+cmt_probs
+tensor([[2.5247e-04, 7.9030e-01, 2.0944e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[2.5247e-04, 7.9030e-01, 2.0944e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 14
+2.5246502E-4 0.7903035 0.20944399 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.352659700
+cmt_probs
+tensor([[0.0163, 0.1551, 0.8285]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0163, 0.1551, 0.8285]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 15
+0.016325243 0.15514755 0.82852715 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.427698900
+cmt_probs
+tensor([[0.0010, 0.4406, 0.5584]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0010, 0.4406, 0.5584]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 16
+9.6262427E-4 0.4405963 0.55844104 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.503268500
+cmt_probs
+tensor([[0.0023, 0.2581, 0.7396]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0023, 0.2581, 0.7396]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 17
+0.0023101391 0.25807446 0.73961544 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.594152900
+cmt_probs
+tensor([[3.7559e-04, 8.8440e-01, 1.1523e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[3.7559e-04, 8.8440e-01, 1.1523e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 18
+3.7559046E-4 0.8843979 0.11522653 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.687992
+cmt_probs
+tensor([[3.9782e-04, 3.2584e-01, 6.7376e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[3.9782e-04, 3.2584e-01, 6.7376e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 19
+3.9782326E-4 0.3258435 0.6737587 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.787620500
+cmt_probs
+tensor([[2.3852e-04, 7.5662e-01, 2.4314e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[2.3852e-04, 7.5662e-01, 2.4314e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 20
+2.3852462E-4 0.7566167 0.24314474 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:38.886188
+cmt_probs
+tensor([[0.0011, 0.4668, 0.5320]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0011, 0.4668, 0.5320]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 21
+0.0011428904 0.46682638 0.53203076 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.010751900
+cmt_probs
+tensor([[1.1462e-04, 9.0935e-01, 9.0533e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[1.1462e-04, 9.0935e-01, 9.0533e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 22
+1.1462393E-4 0.90935236 0.09053307 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.100108400
+cmt_probs
+tensor([[5.5654e-04, 6.2934e-03, 9.9315e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[5.5654e-04, 6.2934e-03, 9.9315e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 23
+5.565371E-4 0.0062934444 0.99315006 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.180344500
+cmt_probs
+tensor([[2.9836e-05, 7.9399e-01, 2.0599e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[2.9836e-05, 7.9399e-01, 2.0599e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 24
+2.9836028E-5 0.793985 0.20598517 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.260626500
+cmt_probs
+tensor([[0.0026, 0.1658, 0.8316]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0026, 0.1658, 0.8316]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 25
+0.002573295 0.16580765 0.8316191 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.346577300
+cmt_probs
+tensor([[6.4214e-05, 9.7097e-01, 2.8964e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[6.4214e-05, 9.7097e-01, 2.8964e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 26
+6.42144E-5 0.9709716 0.028964179 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.448552
+cmt_probs
+tensor([[0.0115, 0.1362, 0.8523]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0115, 0.1362, 0.8523]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 27
+0.011531741 0.13617375 0.8522945 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.530370100
+cmt_probs
+tensor([[0.0008, 0.8025, 0.1967]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0008, 0.8025, 0.1967]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 28
+8.453459E-4 0.80246115 0.19669348 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.610830400
+cmt_probs
+tensor([[6.4987e-05, 1.5130e-02, 9.8480e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[6.4987e-05, 1.5130e-02, 9.8480e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 29
+6.4986525E-5 0.015130476 0.9848045 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.702304400
+cmt_probs
+tensor([[7.5695e-05, 7.6288e-01, 2.3705e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[7.5695e-05, 7.6288e-01, 2.3705e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 30
+7.569497E-5 0.7628779 0.2370464 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.786113900
+cmt_probs
+tensor([[2.6783e-04, 3.2627e-03, 9.9647e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[2.6783e-04, 3.2627e-03, 9.9647e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 31
+2.6783327E-4 0.003262709 0.9964694 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.870503500
+cmt_probs
+tensor([[4.2458e-05, 9.8522e-01, 1.4741e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[4.2458e-05, 9.8522e-01, 1.4741e-02]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 32
+4.245841E-5 0.9852165 0.0147410575 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:39.952335500
+cmt_probs
+tensor([[0.0850, 0.3542, 0.5608]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0850, 0.3542, 0.5608]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 33
+0.08500937 0.35422152 0.56076914 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:40.025209400
+cmt_probs
+tensor([[2.3470e-05, 9.9549e-01, 4.4826e-03]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[2.3470e-05, 9.9549e-01, 4.4826e-03]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 34
+2.34704E-5 0.995494 0.0044825543 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:40.110574600
+cmt_probs
+tensor([[0.0374, 0.0682, 0.8944]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+tensor([[0.0374, 0.0682, 0.8944]], device='cuda:0', grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 35
+0.037380666 0.068188466 0.8944309 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:40.185728900
+cmt_probs
+tensor([[3.7069e-04, 1.9043e-01, 8.0920e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[3.7069e-04, 1.9043e-01, 8.0920e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 36
+3.706898E-4 0.19043261 0.8091967 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+rhythm_result
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+tensor([[0, 0, 0, 0, 2, 1, 2, 2, 2, 2, 1, 2, 1, 1, 1, 2, 1, 2, 1, 2, 1, 2, 1, 2,
+         1, 1, 1, 2, 2, 2, 1, 2, 1, 2, 1, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0,
+         0, 0, 0, 0, 0, 0, 0, 0]], device='cuda:0')
+2025-11-21T06:29:40.260850900
+cmt_probs
+tensor([[6.0431e-05, 2.1341e-02, 9.7860e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+tensor([[6.0431e-05, 2.1341e-02, 9.7860e-01]], device='cuda:0',
+       grad_fn=<SoftmaxBackward0>)
+CMT probabilities, jeton 37
+6.0430506E-5 0.021340985 0.9785986 
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 0
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 1
+Jep RETURNED LONG: 2
+Jep RETURNED LONG: 2

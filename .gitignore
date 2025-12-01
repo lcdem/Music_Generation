@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.vscode/
+*.pth.tar
+*/pkl_files/
+*/results/
+*/experiments/
+*.pkl
+*.ps1
+CMT_CPBP/minicpbp/src/main/java/minicpbp/examples/BP_debug*.txt
